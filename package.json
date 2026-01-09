@@ -18,7 +18,6 @@
     "appId": "moe.koiverse.kagi",
     "productName": "Kagi",
     "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
-    "publish": "never",
     "win": {
       "target": [
         {
