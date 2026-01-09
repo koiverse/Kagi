@@ -55,9 +55,9 @@ There is no cloud synchronization, telemetry, or third-party dependency. Your da
 
 ## Platform Support
 
-- **Windows**: Supported
-- **Linux**: Supported (X11 / Wayland)
-- **macOS**: Not currently supported
+- **Windows**: ✅ Supported
+- **Linux**: ✅ Supported (X11 / Wayland)
+- **macOS**: ✅ Supported
 
 ---
 
@@ -113,6 +113,9 @@ No secrets are transmitted, synchronized, or processed remotely.
 
 Stable releases are available at:  
 https://github.com/koiverse/Kagi/releases/latest
+
+Beta / debug builds:  
+https://nightly.link/koiverse/Kagi/workflows/debug-builds/main?preview
 
 ---
 
