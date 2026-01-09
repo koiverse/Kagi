@@ -37,7 +37,7 @@ jobs:
       - name: Upload debug artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: kagi-${{ runner.os }}-debug-${{ github.sha }}
+          name: kagi-${{ runner.os }}-debug
           path: |
             dist/**/*.exe
             dist/**/*.dmg
